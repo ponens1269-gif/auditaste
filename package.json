@@ -1,0 +1,13 @@
+{
+  "name": "auditaste-multiuser",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Auditaste multi-user music rating community",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
